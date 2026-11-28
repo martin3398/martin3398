@@ -2,7 +2,7 @@
 
 ☸️ **Kubernetes Platform Engineer** at [CONET](https://www.conet.de/)  
 💻 Previously **Software Engineer** at [CHECK24](https://www.check24.de/) and [DHL](https://www.dhl.com/)  
-🎓 M.Sc. Computer Science alumnus — [RWTH Aachen](https://www.rwth-aachen.de/), [University of Edinburgh](https://www.ed.ac.uk/), and [Seoul National University](https://en.snu.ac.kr/)
+🎓 M.Sc. Computer Science alumnus of [RWTH Aachen](https://www.rwth-aachen.de/), [University of Edinburgh](https://www.ed.ac.uk/), and [Seoul National University](https://en.snu.ac.kr/)
 
 #### 🔧 Focus & Tech Stack
 - **Platform & Orchestration:** Kubernetes, Cloud-Native Infrastructure
