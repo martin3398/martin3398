@@ -1,19 +1,15 @@
 ### Hi there 👋
 
-🏫 Computer Science Student at [RWTH Aachen](https://www.rwth-aachen.de), [University of Edinburgh](https://www.ed.ac.uk/), and [Seoul National University](https://en.snu.ac.kr/).\
-💻 Working at [Check24 Mobilfunk](https://handytarife.check24.de/).
+☸️ **Kubernetes Platform Engineer** at [CONET](https://www.conet.de/)  
+💻 Previously **Software Engineer** at [CHECK24](https://www.check24.de/) and [DHL](https://www.dhl.com/)  
+🎓 M.Sc. Computer Science alumnus — [RWTH Aachen](https://www.rwth-aachen.de/), [University of Edinburgh](https://www.ed.ac.uk/), and [Seoul National University](https://en.snu.ac.kr/)
 
-<!--
-**martin3398/martin3398** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### 🔧 Focus & Tech Stack
+- **Platform & Orchestration:** Kubernetes, Cloud-Native Infrastructure
+- **Infrastructure as Code & Automation:** OpenTofu, Ansible, Automation
+- **Delivery:** GitOps, CI/CD
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![GitOps](https://img.shields.io/badge/GitOps-F05032?style=for-the-badge&logo=git&logoColor=white)
